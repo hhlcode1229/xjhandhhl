@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>致我的宝贝｜生日快乐</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            min-height: 100vh;
+            background-color: #fff7f7;
+            font-family: system-ui, -apple-system, sans-serif;
+            color: #443333;
+            padding: 40px 20px;
+            line-height: 1.75;
+        }
+        .container {
+            max-width: 640px;
+            margin: 0 auto;
+        }
+        h1 {
+            text-align: center;
+            font-size: 26px;
+            margin-bottom: 24px;
+            font-weight: 500;
+        }
+        .text-block {
+            margin-bottom: 32px;
+            font-size: 16px;
+        }
+        .media-wrap {
+            margin: 30px 0;
+        }
+        video, audio {
+            width: 100%;
+            border-radius: 12px;
+        }
+        .photo {
+            width: 100%;
+            border-radius: 12px;
+            margin:16px 0;
+        }
+        .footer-note{
+            margin-top:48px;
+            text-align:center;
+            font-size:14px;
+            color:#886666;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h1>生日快乐</h1>
+
+    <div class="text-block">
+        <p>在这里写下你的告白心里话。</p>
+        <p>可以写你们的故事，想说却没有当面讲出口的话。</p>
+    </div>
+
+    <!-- 示例照片，把链接替换成你的图片地址，不需要图片就删掉这一段 -->
+    <img class="photo" src="你的图片地址" alt="合照">
+
+    <!-- 录音模块，不需要音频可以直接删除整块 -->
+    <div class="media-wrap">
+        <h3>给你的录音</h3>
+        <audio controls>
+            <source src="你的音频地址.mp3" type="audio/mpeg">
+            你的浏览器不支持音频播放
+        
+    </div>
+
+    <!-- 视频模块，不需要视频可以直接删除整块 -->
+    <div class="media-wrap">
+        <h3>一段想对你说的视频</h3>
+        <video controls muted>
+            <source src="你的视频地址.mp4" type="video/mp4">
+            浏览器不支持视频
+        </video>
+    </div>
+
+    <div class="footer-note">
+        一份只属于我们的纪念
+    </div>
+</div>
+</body>
+</html>
